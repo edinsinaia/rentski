@@ -331,3 +331,7 @@ td.soft { font-family: var(--font-body); font-weight: 700; font-size: 15px; colo
 [dir="rtl"] .eyebrow, [dir="rtl"] .eyebrow-dark, [dir="rtl"] .panel-head, [dir="rtl"] .card .time, [dir="rtl"] th { letter-spacing: 0; }
 [dir="rtl"] .panel-row .t, [dir="rtl"] .stat .big, [dir="rtl"] td.price, [dir="rtl"] .total .sum, [dir="rtl"] .brand, [dir="rtl"] .address, [dir="rtl"] .legal { unicode-bidi: plaintext; }
 [dir="rtl"] input[type="tel"], [dir="rtl"] input[type="email"], [dir="rtl"] input[type="number"], [dir="rtl"] input[type="date"] { direction: ltr; text-align: end; }
+
+/* 11 servicii: cardul cu detaliul practic umple ultimul rând */
+@media (min-width: 901px) { .service.muted-card { grid-column: span 2; } }
+@media (max-width: 900px) { .service.muted-card { grid-column: 1 / -1; } }

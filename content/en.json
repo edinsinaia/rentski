@@ -57,16 +57,16 @@
   ],
   "home": {
     "title": "Ski & Snowboard Rental Sinaia, next to the train station, 60 lei/day",
-    "description": "Ski, snowboard and sled rental 3 minutes from Sinaia train station. Changing room, luggage storage, taxi to the gondola. Ski school. Book online.",
+    "description": "Ski, snowboard and sled rental 3 minutes from Sinaia train station. Luggage storage, taxi to the gondola. Ski school. Book online.",
     "eyebrow": "Just 3 minutes from Sinaia train station",
     "h1": "Step off the train, gear up and head for the slopes.",
-    "lead": "A good day of skiing starts with as little time as possible wasted getting there. At our rental centre, a 3-minute walk from Sinaia train station, you'll find ski and snowboard equipment for children and adults, sleds, and everything else you need for a day in the snow. We help you choose the right gear, you can change here, leave your luggage with us safely and, when you're ready, we call you a taxi to the gondola.",
+    "lead": "A good day of skiing starts with as little time as possible wasted getting there. At our rental centre, a 3-minute walk from Sinaia train station, you'll find ski and snowboard equipment for children and adults, sleds, and everything else you need for a day in the snow. We help you choose the right gear, leave your luggage with us safely and, when you're ready, we call you a taxi to the gondola.",
     "priceLine": "Full ski or snowboard set: 60 lei/day.",
     "hoursLine": "Find us at 1 Octavian Goga Street, Sinaia, daily from 08:00 to 18:00 during the ski season.",
     "panelTitle": "Train to gondola in about 30 minutes",
     "panel": [
       {"t": "0'", "text": "You arrive at Sinaia station. Step off the train and walk to our rental centre."},
-      {"t": "3'", "text": "You're already here. Pick your gear, get changed and drop off your bags."},
+      {"t": "3'", "text": "You're already here. Pick your gear, gear up and drop off your bags."},
       {"t": "15'", "text": "Off to the gondola. We call you a taxi so you don't waste time looking for transport."},
       {"t": "30'", "text": "Ready to go up. You reach the gondola base and, with a pass bought online, skip the ticket queue.", "strong": true}
     ],
@@ -75,7 +75,7 @@
       "intro": "If you come to Sinaia by train, there's no need to cross town dragging your bags or hunt for a rental shop near the slopes. We're right by the station, in a spot from which your whole day is easy to organise.",
       "steps": [
         {"icon": "train", "time": "Minute 0", "h3": "You've arrived in Sinaia", "text": "As you leave the station, climb the stairs in front of it and continue along Octavian Goga Street. Our centre is at number 1, about a three-minute walk."},
-        {"icon": "home", "time": "Minutes 3 - 15", "h3": "We pick the right gear together", "text": "You don't need to know in advance which skis or boots suit you. We ask a few questions about height, weight and experience on the slopes, then help you choose. We have a changing room and a place to leave your luggage until you return. If you booked in advance, your equipment is prepared in your size so everything goes faster."},
+        {"icon": "home", "time": "Minutes 3 - 15", "h3": "We pick the right gear together", "text": "You don't need to know in advance which skis or boots suit you. We ask a few questions about height, weight and experience on the slopes, then help you choose. We have a place to leave your luggage until you return. If you booked in advance, your equipment is prepared in your size so everything goes faster."},
         {"icon": "taxi", "time": "Minutes 15 - 25", "h3": "The ride to the gondola", "text": "When you're ready, we call a taxi that takes you straight to the base of the Sinaia gondola. In normal traffic the ride takes about 10 minutes. A ride costs around 30 lei and can be shared by up to three people with equipment."},
         {"icon": "gondola", "time": "Around minute 30", "h3": "The climb begins", "text": "We recommend buying your ski pass online before you reach the gondola. You receive a QR code to use at the pass machines, without stopping at the ticket office. If you're not sure which pass to choose, we'll help."}
       ],
@@ -90,7 +90,6 @@
         {"icon": "skier", "h3": "Skis and snowboards", "text": "Full sets for children and adults, suited to beginners and experienced riders alike. We help you choose skis, boots or a snowboard based on your level and size."},
         {"icon": "sled", "h3": "Sleds for children", "text": "The little ones can enjoy the snow too, even before they're on skis. We rent sleds, including models with a seat and safety belt for younger children."},
         {"icon": "helmet", "h3": "Helmets and ski goggles", "text": "No accessories of your own? Rent them here. Helmets and goggles are available separately, 15 lei per day each."},
-        {"icon": "cabin", "h3": "Changing room", "text": "No need to travel to Sinaia in your ski clothes. Change comfortably at the centre before leaving for the gondola."},
         {"icon": "bag", "h3": "Luggage storage", "text": "Leave your backpack, travel bag or town clothes with us. We keep them until you return, so you can enjoy the day without extra baggage."},
         {"icon": "taxi", "h3": "Taxi to the gondola", "text": "No need to find transport yourself. We call a taxi that takes you to the gondola. The ride costs around 30 lei for up to three people with equipment."},
         {"icon": "card", "h3": "Help with your ski pass", "text": "Not sure whether you need a half-day or a full-day pass? We explain the options and show you how to buy online before you reach the gondola."},
@@ -98,7 +97,7 @@
         {"icon": "school", "h3": "Ski and snowboard lessons", "text": "Want to learn to ski or improve your technique? Book a lesson with our instructor. We run private lessons for children and adults, in English or Romanian."},
         {"icon": "calendar", "h3": "Advance booking", "text": "Already know which day you're arriving? Send us the details in advance and we'll have the right equipment ready. On arrival, all that's left is to try it on and head for the slopes."},
         {"icon": "voucher", "h3": "10% off at Ramayana restaurant", "text": "After a day in the mountains, a hot meal is welcome. When you rent from us you receive a voucher for 10% off at Ramayana restaurant, 19 Carol I Boulevard, close to the centre.", "highlight": true},
-        {"icon": "no", "h3": "One useful detail before you come", "text": "Our centre has a changing room and luggage storage, but no customer toilet. We'd rather you know in advance so you can plan your stop.", "muted": true}
+        {"icon": "no", "h3": "One useful detail before you come", "text": "Come dressed for skiing. At the centre you leave your bags and gear up, but there is no customer toilet. We'd rather you know in advance so you can plan your stop.", "muted": true}
       ]
     },
     "pricing": {
@@ -179,7 +178,7 @@
   "pages": {
     "inchirieri-ski-snowboard-sinaia": {
       "title": "Ski and snowboard rental in Sinaia, 60 lei/day, by the train station",
-      "description": "Full ski or snowboard set for 60 lei/day, 3 minutes from Sinaia train station. Changing room, luggage storage, taxi to the gondola. Book online.",
+      "description": "Full ski or snowboard set for 60 lei/day, 3 minutes from Sinaia train station. Luggage storage, taxi to the gondola. Book online.",
       "crumb": "Rental",
       "icon": "skier",
       "eyebrow": "Ski and snowboard rental",
@@ -188,10 +187,10 @@
       "stat": {"big": "60 lei", "small": "per day, full set", "link": "See all prices", "href": "#preturi"},
       "cta": {"primary": "reserve", "secondary": "whatsapp"},
       "sections": [
-        {"type": "text", "h2": "What else you'll find here", "text": "A changing room, luggage storage for the whole day, helmets and goggles at 15 lei a day each, and a taxi we call for you to the gondola (around 30 lei per ride, up to 3 people with equipment). When you rent, you also receive a voucher for 10% off at Ramayana restaurant, 50 metres away."},
+        {"type": "text", "h2": "What else you'll find here", "text": "Luggage storage for the whole day, helmets and goggles at 15 lei a day each, and a taxi we call for you to the gondola (around 30 lei per ride, up to 3 people with equipment). When you rent, you also receive a voucher for 10% off at Ramayana restaurant, 50 metres away."},
         {"type": "steps", "h2": "How it works", "items": [
           "Book online the evening before, or just come in between 08:00 and 18:00.",
-          "Get changed, leave your bags, try on the boots.",
+          "Leave your bags, try on the boots.",
           "Take the taxi to the gondola. In the evening, return the gear and collect your bags."
         ]},
         {"type": "pricing"}
@@ -296,7 +295,7 @@
           ["The old cable car, from the town centre", "departs every half hour", "ski pass", "Not recommended: it carries 35 people every half hour, so when it's busy you wait a long time."],
           ["On foot", "4 km uphill through the Furnica district", "0 lei", "A nice walk without equipment; with skis on your back you lose at least an hour of your ski day."]
         ]},
-        {"type": "text", "h2": "The option we recommend", "text": "Stop at our centre, 3 minutes from the station. Get changed, gear up, leave your bags, and the taxi we call drops you at the base of the gondola. With a pass bought online, you walk straight in."},
+        {"type": "text", "h2": "The option we recommend", "text": "Stop at our centre, 3 minutes from the station. Gear up, leave your bags, and the taxi we call drops you at the base of the gondola. With a pass bought online, you walk straight in."},
         {"type": "text", "h2": "In the evening, coming down", "text": "Also by taxi, also around 30 lei. Take the number of the taxi you went up with and call it as you board the gondola to come down: when you reach the car park at the gondola base, the taxi is already waiting."},
         {"type": "map"}
       ],

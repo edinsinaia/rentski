@@ -112,10 +112,10 @@
   ],
   "home": {
     "title": "Închirieri Ski & Snowboard Sinaia, lângă gară, 60 lei/zi",
-    "description": "Închirieri ski, snowboard și sănii la 3 minute de Gara Sinaia. Cabină de schimb, bagaje, taxi la gondolă. Școală de ski. Rezervă online.",
+    "description": "Închirieri ski, snowboard și sănii la 3 minute de Gara Sinaia. Depozit de bagaje, taxi la gondolă. Școală de ski. Rezervă online.",
     "eyebrow": "La doar 3 minute de Gara Sinaia",
     "h1": "Cobori din tren, te echipezi și pornești spre pârtie.",
-    "lead": "O zi reușită la schi începe cu cât mai puțin timp pierdut pe drum. La centrul nostru de închirieri, aflat la doar 3 minute de mers pe jos de Gara Sinaia, găsești echipamente de schi și snowboard pentru copii și adulți, sănii și tot ce ai nevoie pentru o zi pe zăpadă. Te ajutăm să alegi echipamentul potrivit, te poți schimba la noi, îți poți lăsa bagajele în siguranță și, când ești gata, îți chemăm un taxi până la gondolă.",
+    "lead": "O zi reușită la schi începe cu cât mai puțin timp pierdut pe drum. La centrul nostru de închirieri, aflat la doar 3 minute de mers pe jos de Gara Sinaia, găsești echipamente de schi și snowboard pentru copii și adulți, sănii și tot ce ai nevoie pentru o zi pe zăpadă. Te ajutăm să alegi echipamentul potrivit, îți poți lăsa bagajele în siguranță și, când ești gata, îți chemăm un taxi până la gondolă.",
     "hoursLine": "Ne găsești pe Strada Octavian Goga nr. 1, Sinaia, zilnic între 08:00 și 18:00, pe durata sezonului de schi.",
     "panelTitle": "De la tren la gondolă, în aproximativ 30 de minute",
     "panel": [
@@ -125,7 +125,7 @@
       },
       {
         "t": "3'",
-        "text": "Ești deja la noi. Îți alegi echipamentul, te schimbi și îți lași bagajele."
+        "text": "Ești deja la noi. Îți alegi echipamentul, te echipezi și îți lași bagajele."
       },
       {
         "t": "15'",
@@ -151,7 +151,7 @@
           "icon": "home",
           "time": "Minutele 3 - 15",
           "h3": "Alegem echipamentul potrivit",
-          "text": "Nu trebuie să știi dinainte ce schiuri sau ce clăpari ți se potrivesc. Îți cerem câteva informații despre înălțime, greutate și experiența pe pârtie, apoi te ajutăm să alegi. Avem cabină de schimb și spațiu unde îți poți lăsa bagajele până la întoarcere. Dacă ai rezervat în avans, pregătim echipamentul pe mărimea ta, astfel încât totul să meargă mai repede."
+          "text": "Nu trebuie să știi dinainte ce schiuri sau ce clăpari ți se potrivesc. Îți cerem câteva informații despre înălțime, greutate și experiența pe pârtie, apoi te ajutăm să alegi. Avem spațiu unde îți poți lăsa bagajele până la întoarcere. Dacă ai rezervat în avans, pregătim echipamentul pe mărimea ta, astfel încât totul să meargă mai repede."
         },
         {
           "icon": "taxi",
@@ -188,11 +188,6 @@
           "icon": "helmet",
           "h3": "Căști și ochelari de schi",
           "text": "Dacă nu ai propriile accesorii, le poți închiria de la noi. Casca și ochelarii sunt disponibili separat, fiecare la 15 lei pe zi."
-        },
-        {
-          "icon": "cabin",
-          "h3": "Cabină de schimb",
-          "text": "Nu trebuie să călătorești până la Sinaia îmbrăcat în echipamentul de schi. Te poți schimba confortabil la centru, înainte de plecarea spre gondolă."
         },
         {
           "icon": "bag",
@@ -233,7 +228,7 @@
         {
           "icon": "no",
           "h3": "Un detaliu util înainte să vii",
-          "text": "Centrul nostru dispune de cabină de schimb și spațiu pentru bagaje, însă nu are toaletă pentru clienți. Preferăm să știi acest lucru dinainte, ca să îți poți organiza oprirea cât mai bine.",
+          "text": "Vino gata îmbrăcat de schi. La centru îți lași bagajele și te echipezi, însă nu avem toaletă pentru clienți. Preferăm să știi acest lucru dinainte, ca să îți poți organiza oprirea cât mai bine.",
           "muted": true
         }
       ]
@@ -406,7 +401,7 @@
   "pages": {
     "inchirieri-ski-snowboard-sinaia": {
       "title": "Închirieri ski și snowboard Sinaia, 60 lei/zi, lângă gară",
-      "description": "Echipament complet de ski sau snowboard cu 60 lei/zi, la 3 minute de Gara Sinaia. Cabină de schimb, depozit bagaje, taxi la gondolă. Rezervă online.",
+      "description": "Echipament complet de ski sau snowboard cu 60 lei/zi, la 3 minute de Gara Sinaia. Depozit bagaje, taxi la gondolă. Rezervă online.",
       "crumb": "Închirieri",
       "icon": "skier",
       "eyebrow": "Închirieri ski și snowboard",
@@ -426,14 +421,14 @@
         {
           "type": "text",
           "h2": "Ce mai găsești aici",
-          "text": "Cabină de schimb, depozit pentru bagaje pe toată ziua, cască și ochelari cu 15 lei pe zi fiecare, taxi chemat de noi până la gondolă (aproximativ 30 lei pe cursă, până la 3 persoane cu echipament). După închiriere primești și voucherul de 10% reducere la restaurantul Ramayana, la 50 de metri de noi."
+          "text": "Depozit pentru bagaje pe toată ziua, cască și ochelari cu 15 lei pe zi fiecare, taxi chemat de noi până la gondolă (aproximativ 30 lei pe cursă, până la 3 persoane cu echipament). După închiriere primești și voucherul de 10% reducere la restaurantul Ramayana, la 50 de metri de noi."
         },
         {
           "type": "steps",
           "h2": "Cum funcționează",
           "items": [
             "Rezervi online de seara sau vii direct, între 08:00 și 18:00.",
-            "Te schimbi, îți lași bagajul, probezi clăparii.",
+            "Îți lași bagajul, probezi clăparii.",
             "Pleci cu taxiul la gondolă. Seara predai echipamentul și îți iei bagajul."
           ]
         },
@@ -717,7 +712,7 @@
         {
           "type": "text",
           "h2": "Varianta pe care o recomandăm",
-          "text": "Te oprești la noi, la 3 minute de gară. Te schimbi, te echipezi, îți lași bagajul, iar taxiul pe care îl chemăm noi te lasă la baza gondolei. Cu cartela cumpărată online intri direct."
+          "text": "Te oprești la noi, la 3 minute de gară. Te echipezi, îți lași bagajul, iar taxiul pe care îl chemăm noi te lasă la baza gondolei. Cu cartela cumpărată online intri direct."
         },
         {
           "type": "text",
