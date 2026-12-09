@@ -111,6 +111,7 @@
     }
   ],
   "home": {
+    "news": {"tag": "Nou", "text": "S-a deschis sezonul de schi la Sinaia", "href": "/deschidere-sezon-ski-sinaia-2026/"},
     "title": "Închirieri Ski & Snowboard Sinaia, lângă gară, 60 lei/zi",
     "description": "Închirieri ski, snowboard și sănii la 3 minute de Gara Sinaia. Depozit de bagaje, taxi la gondolă. Școală de ski. Rezervă online.",
     "eyebrow": "La doar 3 minute de Gara Sinaia",
@@ -399,6 +400,84 @@
     "priceLine": "Echipament complet de schi sau snowboard: 60 lei/zi."
   },
   "pages": {
+    "deschidere-sezon-ski-sinaia-2026": {
+      "title": "S-a deschis sezonul de schi 2026-2027 la Sinaia: pârtia Lăptici 1 și gondola",
+      "description": "De joi, 10 decembrie 2026, se schiază la Sinaia pe pârtia Lăptici 1 și repornește gondola din oraș. Programul instalațiilor și ce să verifici înainte să pleci.",
+      "crumb": "Noutăți",
+      "icon": "gondola",
+      "eyebrow": "Deschidere sezon 2026 - 2027",
+      "h1": "S-a deschis sezonul de schi 2026‑2027 la Sinaia",
+      "lead": "Gondola Sinaia a anunțat deschiderea sezonului: de joi, 10 decembrie 2026, se schiază pe pârtia Lăptici 1, pregătită în mare parte cu zăpadă artificială. Tot de joi repornește și gondola din oraș, după mai bine de trei luni de pauză.",
+      "stat": {
+        "big": "10 dec",
+        "small": "prima zi de schi a sezonului 2026 - 2027 la Sinaia",
+        "link": "Vremea și starea pârtiilor",
+        "href": "/vremea-partii-sinaia/"
+      },
+      "cta": {
+        "primary": "reserve",
+        "secondary": "whatsappWeather"
+      },
+      "sections": [
+        {
+          "type": "table",
+          "h2": "Programul instalațiilor",
+          "cols": [
+            "Instalație",
+            "Program"
+          ],
+          "rows": [
+            [
+              "Gondola și telecabina Sinaia (oraș - Cota 1400)",
+              "Joi 09:00 - 17:00, iar de vineri, 11 decembrie, de la 08:00"
+            ],
+            [
+              "Gondola Carp",
+              "09:30 - 16:30"
+            ],
+            [
+              "Telescaunul Soarelui",
+              "09:30 - 16:00"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "h2": "Înainte să pleci de acasă",
+          "text": "Deocamdată e deschisă o singură pârtie, iar pentru vineri se anunță vânt, deci programul se poate schimba. Verifică dimineața pagina Gondola Sinaia sau scrie-ne pe WhatsApp de la 08:00. Dacă gondola nu funcționează în ziua ta, îți mutăm rezervarea fără costuri.",
+          "links": [
+            {
+              "label": "Gondola Sinaia pe Facebook",
+              "href": "link:gondolaFacebook"
+            },
+            {
+              "label": "Camere web pârtii Sinaia",
+              "href": "link:webcam"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "h2": "Noi suntem deschiși zilnic, 08:00 - 18:00",
+          "text": "Set complet de schi sau snowboard la 60 lei/zi, la 3 minute de Gara Sinaia. Rezervă online și găsești echipamentul pregătit."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ce pârtii sunt deschise la Sinaia?",
+          "a": "La deschiderea sezonului, pe 10 decembrie 2026, e deschisă pârtia Lăptici 1. Pentru situația la zi, verifică pagina Gondola Sinaia sau scrie-ne pe WhatsApp."
+        },
+        {
+          "q": "Ce se întâmplă dacă gondola nu funcționează în ziua mea?",
+          "a": "Îți mutăm rezervarea fără costuri. Dacă ai plătit echipamentul și gondola nu a mers deloc în ziua respectivă, îți dăm banii înapoi."
+        }
+      ],
+      "ctaBand": {
+        "h2": "Rezervă echipamentul pentru prima zi de schi.",
+        "text": "Formularul îți arată totalul și trimite cererea pe WhatsApp.",
+        "button": "reserve"
+      }
+    },
     "inchirieri-ski-snowboard-sinaia": {
       "title": "Închirieri ski și snowboard Sinaia, 60 lei/zi, lângă gară",
       "description": "Echipament complet de ski sau snowboard cu 60 lei/zi, la 3 minute de Gara Sinaia. Depozit bagaje, taxi la gondolă. Rezervă online.",
@@ -814,7 +893,7 @@
   "weatherMessage": "Bună! Cum e vremea pe pârtie azi și ce e deschis?",
   "today": {
     "h2": "Azi pe pârtie",
-    "text": "Sezonul 2026 - 2027 nu a început. Din decembrie, aici găsești în fiecare dimineață starea pârtiilor, scrisă de noi de la centru.",
+    "text": "Sezonul 2026 - 2027 s-a deschis joi, 10 decembrie: se schiază pe pârtia Lăptici 1, iar gondola din oraș funcționează. Pentru situația de azi, scrie-ne pe WhatsApp de la 08:00.", "date": "9 decembrie 2026", "more": "Citește detaliile deschiderii", "moreHref": "/deschidere-sezon-ski-sinaia-2026/",
     "updated": "Actualizat"
   }
 }

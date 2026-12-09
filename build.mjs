@@ -279,6 +279,7 @@ function homePage(c, lang) {
 <section class="hero bg-surface" id="top">
 <div class="wrap">
 <div class="hero-copy">
+${h.news ? `<a class="news-pill" href="${resolveHref(c, lang, h.news.href)}"><strong>${esc(h.news.tag)}</strong><span>${esc(h.news.text)}</span></a>` : ''}
 <span class="eyebrow">${icon('pin', 18)}${esc(h.eyebrow)}</span>
 <h1>${esc(h.h1)}</h1>
 <p class="lead">${esc(h.lead)}</p>
@@ -370,7 +371,7 @@ function subPage(c, lang, slug) {
   const jsonld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const sections = p.sections.map(s => {
     switch (s.type) {
-      case 'text': { const links = s.links || (s.link ? [s.link] : []); return `<section class="section"><div class="wrap"><div class="text-block"><h2>${esc(s.h2)}</h2><p>${esc(s.text)}</p>${links.length ? `<div class="btn-row">${links.map(l => `<a class="btn btn-sm btn-line" href="${resolveHref(c, lang, l.href)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>` : ''}</div></div></section>`; }
+      case 'text': { const links = s.links || (s.link ? [s.link] : []); return `<section class="section"><div class="wrap"><div class="text-block"><h2>${esc(s.h2)}</h2><p>${esc(s.text)}</p>${links.length ? `<div class="btn-row">${links.map(l => `<a class="btn btn-sm btn-line" href="${resolveHref(c, lang, l.href)}"${l.href.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${esc(l.label)}</a>`).join('')}</div>` : ''}</div></div></section>`; }
       case 'steps': return `<section class="section bg-surface"><div class="wrap"><div class="section-head"><h2>${esc(s.h2)}</h2></div><ol class="steps">${s.items.map(i => `<li>${esc(i)}</li>`).join('')}</ol></div></section>`;
       case 'pricing': return `<section class="section" id="preturi"><div class="wrap split"><div class="section-head" style="margin:0"><h2>${esc(c.home.pricing.h2)}</h2><p class="lead">${esc(c.home.pricing.intro)}</p></div>${pricingTable(c, c.home.pricing)}</div></section>`;
       case 'twoCol': return `<section class="section"><div class="wrap two-col"><div class="box"><h2>${esc(s.left.h2)}</h2>${s.left.paras.map((t, i) => `<p${i === s.left.paras.length - 1 ? ' class="strong"' : ''}>${esc(t)}</p>`).join('')}</div><div class="list"><h2>${esc(s.right.h2)}</h2><ul class="checklist">${s.right.items.map(i => `<li>${icon('check', 22, 2.5)}<span>${esc(i)}</span></li>`).join('')}</ul></div></div></section>`;
@@ -378,7 +379,7 @@ function subPage(c, lang, slug) {
       case 'reviews': return reviewsBlock(c, lang, c.home.reviews.items, s.h2, s.who);
       case 'table': return `<section class="section"><div class="wrap"><div class="section-head"><h2>${esc(s.h2)}</h2></div><div class="table-card"><table class="plain-table"><thead><tr>${s.cols.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${s.rows.map(r => `<tr>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div></section>`;
       case 'map': return `<section class="section bg-surface"><div class="wrap">${mapBlock(c)}</div></section>`;
-      case 'today': return `<section class="section"><div class="wrap"><div class="today"><h2>${esc(c.today.h2)}</h2><p>${esc(c.today.text)}</p><span class="stamp">${esc(c.today.updated)}: —</span></div></div></section>`;
+      case 'today': return `<section class="section"><div class="wrap"><div class="today"><h2>${esc(c.today.h2)}</h2><p>${esc(c.today.text)}</p><span class="stamp">${esc(c.today.updated)}: ${esc(c.today.date || '—')}</span>${c.today.more ? `<div class="btn-row"><a class="btn btn-sm btn-line" href="${resolveHref(c, lang, c.today.moreHref)}">${esc(c.today.more)}</a></div>` : ''}</div></div></section>`;
       default: return '';
     }
   }).join('\n');

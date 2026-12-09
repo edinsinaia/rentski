@@ -56,6 +56,7 @@
     {"slug": "#rezervare", "label": "Booking"}
   ],
   "home": {
+    "news": {"tag": "New", "text": "The ski season is open in Sinaia", "href": "/deschidere-sezon-ski-sinaia-2026/"},
     "title": "Ski & Snowboard Rental Sinaia, next to the train station, 60 lei/day",
     "description": "Ski, snowboard and sled rental 3 minutes from Sinaia train station. Luggage storage, taxi to the gondola. Ski school. Book online.",
     "eyebrow": "Just 3 minutes from Sinaia train station",
@@ -176,6 +177,84 @@
     }
   },
   "pages": {
+    "deschidere-sezon-ski-sinaia-2026": {
+      "title": "The 2026-2027 ski season is open in Sinaia: Lăptici 1 slope and the gondola",
+      "description": "From Thursday, 10 December 2026, you can ski in Sinaia on the Lăptici 1 slope, and the gondola from town is running again. Lift hours and what to check before you leave.",
+      "crumb": "News",
+      "icon": "gondola",
+      "eyebrow": "Season opening 2026 - 2027",
+      "h1": "The 2026‑2027 ski season is open in Sinaia",
+      "lead": "Gondola Sinaia has announced the start of the season: from Thursday, 10 December 2026, skiing is open on the Lăptici 1 slope, prepared mostly with artificial snow. The gondola from town also restarts on Thursday, after more than three months closed.",
+      "stat": {
+        "big": "10 Dec",
+        "small": "first ski day of the 2026 - 2027 season in Sinaia",
+        "link": "Weather and slope conditions",
+        "href": "/vremea-partii-sinaia/"
+      },
+      "cta": {
+        "primary": "reserve",
+        "secondary": "whatsappWeather"
+      },
+      "sections": [
+        {
+          "type": "table",
+          "h2": "Lift opening hours",
+          "cols": [
+            "Lift",
+            "Hours"
+          ],
+          "rows": [
+            [
+              "Sinaia gondola and cable car (town - Cota 1400)",
+              "Thursday 09:00 - 17:00, and from Friday, 11 December, from 08:00"
+            ],
+            [
+              "Carp gondola",
+              "09:30 - 16:30"
+            ],
+            [
+              "Soarelui chairlift",
+              "09:30 - 16:00"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "h2": "Before you leave home",
+          "text": "For now only one slope is open, and wind is forecast for Friday, so the schedule may change. Check the Gondola Sinaia page in the morning or message us on WhatsApp from 08:00. If the gondola isn't running on your day, we move your booking at no cost.",
+          "links": [
+            {
+              "label": "Sinaia Gondola on Facebook",
+              "href": "link:gondolaFacebook"
+            },
+            {
+              "label": "Sinaia slope webcams",
+              "href": "link:webcam"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "h2": "We are open daily, 08:00 - 18:00",
+          "text": "Full ski or snowboard set for 60 lei a day, 3 minutes from Sinaia train station. Book online and your equipment is ready when you arrive."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which slopes are open in Sinaia?",
+          "a": "At the season opening on 10 December 2026, the Lăptici 1 slope is open. For today's situation, check the Gondola Sinaia page or message us on WhatsApp."
+        },
+        {
+          "q": "What happens if the gondola isn't running on my day?",
+          "a": "We move your booking at no cost. If you paid for equipment and the gondola didn't run at all that day, we refund you."
+        }
+      ],
+      "ctaBand": {
+        "h2": "Book your equipment for your first ski day.",
+        "text": "The form shows your total and sends the request on WhatsApp.",
+        "button": "reserve"
+      }
+    },
     "inchirieri-ski-snowboard-sinaia": {
       "title": "Ski and snowboard rental in Sinaia, 60 lei/day, by the train station",
       "description": "Full ski or snowboard set for 60 lei/day, 3 minutes from Sinaia train station. Luggage storage, taxi to the gondola. Book online.",
@@ -331,5 +410,5 @@
     }
   },
   "weatherMessage": "Hello! How is the weather on the slopes today and what's open?",
-  "today": {"h2": "On the slopes today", "text": "The 2026 - 2027 season hasn't started yet. From December, you'll find the slope conditions here every morning, written by us at the centre.", "updated": "Updated"}
+  "today": {"h2": "On the slopes today", "text": "The 2026 - 2027 season opened on Thursday, 10 December: skiing is on the Lăptici 1 slope and the gondola from town is running. For today's conditions, message us on WhatsApp from 08:00.", "date": "9 December 2026", "more": "Read the opening details", "moreHref": "/deschidere-sezon-ski-sinaia-2026/", "updated": "Updated"}
 }
