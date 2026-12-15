@@ -23,7 +23,7 @@
     "mapOpen": "https://www.google.com/maps/search/?api=1&query=Strada+Octavian+Goga+1+Sinaia",
     "gondolaFacebook": "https://www.facebook.com/share/1A3qyiqGR3/"
   },
-  "prices": {"full": 60, "skis": 40, "boots": 40, "poles": 20, "helmet": 15, "goggles": 15, "sled": 40, "lessonHour": 250, "lesson2h": 500, "groupDiscount": 25, "lessonGroup": 400},
+  "prices": {"full": 60, "skis": 40, "boots": 40, "poles": 20, "helmet": 15, "goggles": 15, "sled": 40, "lessonHour": 300, "lesson2h": 600, "groupDiscount": 25, "lessonGroup": 500},
   "ui": {
     "skipToContent": "Skip to content",
     "menu": "Menu",
@@ -98,7 +98,7 @@
         {"icon": "school", "h3": "Ski and snowboard lessons", "text": "Want to learn to ski or improve your technique? Book a lesson with our instructor. We run private lessons for children and adults, in English or Romanian."},
         {"icon": "calendar", "h3": "Advance booking", "text": "Already know which day you're arriving? Send us the details in advance and we'll have the right equipment ready. On arrival, all that's left is to try it on and head for the slopes."},
         {"icon": "voucher", "h3": "10% off at Ramayana restaurant", "text": "After a day in the mountains, a hot meal is welcome. When you rent from us you receive a voucher for 10% off at Ramayana restaurant, 19 Carol I Boulevard, close to the centre.", "highlight": true},
-        {"icon": "no", "h3": "One useful detail before you come", "text": "Come dressed for skiing. At the centre you leave your bags and gear up, but there is no customer toilet. We'd rather you know in advance so you can plan your stop.", "muted": true}
+        {"icon": "no", "h3": "One useful detail before you come", "text": "Come dressed for skiing. At the centre you leave your bags and gear up, but there is no customer toilet. There is a public toilet 100 m from us.", "muted": true}
       ]
     },
     "pricing": {
@@ -127,9 +127,9 @@
       "more": "Lesson details and prices",
       "colLesson": "Lesson", "colPrice": "Price",
       "rows": [
-        {"item": "Private lesson, one hour", "price": "250 lei"},
-        {"item": "Private lesson, two hours", "price": "500 lei"},
-        {"item": "Group of two or more, two hours", "price": "400 lei / person"}
+        {"item": "Private lesson, one hour", "price": "300 lei"},
+        {"item": "Private lesson, two hours", "price": "600 lei"},
+        {"item": "Group of two or more, two hours", "price": "500 lei / person"}
       ],
       "note": "For larger groups or lessons over several days we can put together a custom offer."
     },
@@ -286,7 +286,7 @@
     },
     "scoala-ski-sinaia": {
       "title": "Ski and snowboard school in Sinaia, private lessons, 5 stars on Google",
-      "description": "Private ski and snowboard lessons in Sinaia for children from age 3 and adults, in English or Romanian. 250 lei/hour, recommended 2-hour lesson 500 lei. Rated 5 on Google.",
+      "description": "Private ski and snowboard lessons in Sinaia for children from age 3 and adults, in English or Romanian. 300 lei/hour, recommended 2-hour lesson 600 lei. Rated 5 on Google.",
       "crumb": "Ski school",
       "icon": "school",
       "eyebrow": "Monitor Ski & Snowboard Sinaia",

@@ -53,10 +53,10 @@
     "helmet": 15,
     "goggles": 15,
     "sled": 40,
-    "lessonHour": 250,
-    "lesson2h": 500,
+    "lessonHour": 300,
+    "lesson2h": 600,
     "groupDiscount": 25,
-    "lessonGroup": 400
+    "lessonGroup": 500
   },
   "ui": {
     "skipToContent": "Sari la conținut",
@@ -229,7 +229,7 @@
         {
           "icon": "no",
           "h3": "Un detaliu util înainte să vii",
-          "text": "Vino gata îmbrăcat de schi. La centru îți lași bagajele și te echipezi, însă nu avem toaletă pentru clienți. Preferăm să știi acest lucru dinainte, ca să îți poți organiza oprirea cât mai bine.",
+          "text": "Vino gata îmbrăcat de schi. La centru îți lași bagajele și te echipezi, însă nu avem toaletă pentru clienți. Există o toaletă publică la 100 m de noi.",
           "muted": true
         }
       ]
@@ -296,15 +296,15 @@
       "rows": [
         {
           "item": "Lecție privată, o oră",
-          "price": "250 lei"
+          "price": "300 lei"
         },
         {
           "item": "Lecție privată, două ore",
-          "price": "500 lei"
+          "price": "600 lei"
         },
         {
           "item": "Grup de minimum două persoane, două ore",
-          "price": "400 lei / persoană"
+          "price": "500 lei / persoană"
         }
       ],
       "note": "Pentru grupuri mai mari sau lecții organizate pe parcursul mai multor zile, putem stabili o ofertă personalizată."
@@ -549,7 +549,7 @@
     },
     "scoala-ski-sinaia": {
       "title": "Școală de ski și snowboard Sinaia, lecții private, 5 stele pe Google",
-      "description": "Lecții private de ski și snowboard în Sinaia, pentru copii de la 3 ani și adulți, în română sau engleză. 250 lei/oră, lecția recomandată de 2 ore 500 lei. Nota 5 pe Google.",
+      "description": "Lecții private de ski și snowboard în Sinaia, pentru copii de la 3 ani și adulți, în română sau engleză. 300 lei/oră, lecția recomandată de 2 ore 600 lei. Nota 5 pe Google.",
       "crumb": "Școală de ski",
       "icon": "school",
       "eyebrow": "Monitor Ski & Snowboard Sinaia",
