@@ -100,7 +100,6 @@ ${alternates}
 <meta property="og:locale" content="${c.locale}">
 <meta name="theme-color" content="#0E1E33">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -416,7 +415,8 @@ cpSync(join(ROOT, 'src/css'), join(DIST, 'css'), { recursive: true });
 cpSync(join(ROOT, 'src/js'), join(DIST, 'js'), { recursive: true });
 if (existsSync(join(ROOT, 'src/img'))) cpSync(join(ROOT, 'src/img'), join(DIST, 'img'), { recursive: true });
 if (existsSync(join(ROOT, 'src/static'))) cpSync(join(ROOT, 'src/static'), DIST, { recursive: true }); // fișiere de verificare etc., copiate în rădăcină
-writeFileSync(join(DIST, 'favicon.svg'), '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#1D5FD1"/><path d="M8 26 L17 10 L22 19 L25 15 L30 26 Z" fill="#fff"/></svg>');
+// favicon.svg scos (serverul il blocheaza la suprascriere, dec 2026)
+if (false) writeFileSync(join(DIST, 'favicon.svg'), '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#1D5FD1"/><path d="M8 26 L17 10 L22 19 L25 15 L30 26 Z" fill="#fff"/></svg>');
 
 const urls = [];
 for (const lang of LANGS) {
