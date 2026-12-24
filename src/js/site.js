@@ -71,3 +71,11 @@
   $('start').addEventListener('change', function () { $('end').min = $('start').value || today; if ($('end').value && $('end').value < $('start').value) $('end').value = $('start').value; update(); });
   update();
 })();
+
+(function () {
+  var n = document.querySelector('.site-notice');
+  if (!n) return;
+  var d = new Date(), pad = function (x) { return (x < 10 ? '0' : '') + x; };
+  var local = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  if (local >= n.getAttribute('data-until')) n.remove();
+})();

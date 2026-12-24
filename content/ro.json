@@ -890,6 +890,7 @@
       }
     }
   },
+  "notice": {"text": "Vineri, 25 decembrie, centrul de închirieri este închis. Ne revedem sâmbătă, 26 decembrie, de la 08:00. Crăciun fericit!", "until": "2026-12-26"},
   "weatherMessage": "Bună! Cum e vremea pe pârtie azi și ce e deschis?",
   "today": {
     "h2": "Azi pe pârtie",

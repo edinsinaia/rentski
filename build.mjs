@@ -112,7 +112,8 @@ ${alternates}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
 </head>
 <body>
-<a class="skip" href="#main">${esc(c.ui.skipToContent)}</a>`;
+<a class="skip" href="#main">${esc(c.ui.skipToContent)}</a>
+${c.notice && new Date().toISOString().slice(0, 10) < c.notice.until ? `<div class="site-notice" data-until="${esc(c.notice.until)}" role="status">${esc(c.notice.text)}</div>` : ''}`;
 }
 
 function header(c, lang, current) {

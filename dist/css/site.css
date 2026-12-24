@@ -342,3 +342,6 @@ td.soft { font-family: var(--font-body); font-weight: 700; font-size: 15px; colo
 .news-pill:hover span { text-decoration: underline; }
 [dir="rtl"] .news-pill { padding: 6px 6px 6px 16px; }
 [dir="rtl"] .news-pill strong { letter-spacing: 0; }
+
+/* Anunț temporar (ex. închis de sărbători) */
+.site-notice { background: #B42318; color: #FFF; text-align: center; font-weight: 600; font-size: 15px; line-height: 1.4; padding: 10px 16px; }

@@ -409,6 +409,7 @@
       "ctaBand": {"h2": "Ask us what it's like up there.", "text": "One WhatsApp message in the morning and you know whether the day is worth it.", "button": "whatsappWeather"}
     }
   },
+  "notice": {"text": "On Friday, 25 December, the rental centre is closed. We're back on Saturday, 26 December, from 08:00. Merry Christmas!", "until": "2026-12-26"},
   "weatherMessage": "Hello! How is the weather on the slopes today and what's open?",
   "today": {"h2": "On the slopes today", "text": "The 2026 - 2027 season opened on Thursday, 10 December: skiing is on the Lăptici 1 slope and the gondola from town is running. For today's conditions, message us on WhatsApp from 08:00.", "date": "9 December 2026", "more": "Read the opening details", "moreHref": "/deschidere-sezon-ski-sinaia-2026/", "updated": "Updated"}
 }
