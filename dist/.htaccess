@@ -3,6 +3,8 @@ RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://rentski.ro%{REQUEST_URI} [L,R=301]
+# serverul nu ne lasă să scriem /sitemap.xml, servim fișierul cu alt nume la aceeași adresă
+RewriteRule ^sitemap\.xml$ /sitemap-rentski.xml [L]
 ErrorDocument 404 /index.html
 # vechile adrese WordPress
 Redirect 301 /ro/prices/ /#preturi
