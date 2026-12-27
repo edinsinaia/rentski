@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync, rea
 import { join } from 'node:path';
 
 const SITE = 'https://rentski.ro';
+const OG_IMAGE = '/img/og-rentski.png';
 const ROOT = new URL('.', import.meta.url).pathname;
 const DIST = join(ROOT, 'dist');
 const LANG_ORDER = ['ro', 'en', 'he'];
@@ -76,6 +77,31 @@ function button(c, lang, key, cls) {
   return `<a class="btn ${cls || b.cls}" href="${b.href}"${ext}>${b.wa ? icon('wa', 20) : ''}${esc(b.label)}</a>`;
 }
 
+// ---------- date structurate (aceleași entități pe toate paginile, legate prin @id) ----------
+const ADDRESS = { '@type': 'PostalAddress', streetAddress: 'Strada Octavian Goga 1', addressLocality: 'Sinaia', addressRegion: 'Prahova', postalCode: '106100', addressCountry: 'RO' };
+const GEO = { '@type': 'GeoCoordinates', latitude: 45.3526297, longitude: 25.5497807 };
+const HOURS = { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '08:00', closes: '18:00' };
+const RENTAL_ID = SITE + '/#inchirieri';
+const SCHOOL_ID = SITE + '/#scoala-ski';
+const FACEBOOK = 'https://www.facebook.com/CentrudeinchirieriskisnowboardSinaia';
+const offer = (name, price, unitText) => ({ '@type': 'Offer', priceCurrency: 'RON', price, priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'RON', unitText }, itemOffered: { '@type': 'Service', name } });
+function website(c, lang) {
+  return { '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: c.brand, alternateName: 'RentSki', inLanguage: lang, publisher: { '@id': RENTAL_ID } };
+}
+function rentalEntity(c, lang) {
+  const pages = c.pages, x = c.prices;
+  return { '@type': 'SportsActivityLocation', '@id': RENTAL_ID, name: c.brand, alternateName: ['RentSki', c.google.rental.name], legalName: c.legal,
+    description: c.home.description, url: SITE + url(lang), image: SITE + OG_IMAGE, telephone: c.phones.rental.display, address: ADDRESS, geo: GEO,
+    openingHoursSpecification: HOURS, priceRange: `${x.goggles}-${x.full} RON`, currenciesAccepted: 'RON', hasMap: c.google.rental.url, sameAs: [FACEBOOK, c.google.rental.url],
+    makesOffer: [offer(pages['inchirieri-ski-snowboard-sinaia'].eyebrow, x.full, 'DAY'), offer(pages['sanii-sinaia'].eyebrow, x.sled, 'DAY')] };
+}
+function schoolEntity(c, lang) {
+  const p = c.pages['scoala-ski-sinaia'];
+  return { '@type': 'SportsActivityLocation', '@id': SCHOOL_ID, name: c.google.school.name, description: p.description, url: SITE + url(lang, 'scoala-ski-sinaia'), image: SITE + OG_IMAGE,
+    telephone: c.phones.school.display, address: ADDRESS, geo: GEO, priceRange: `${c.prices.lessonHour} RON`, sameAs: [c.google.school.url],
+    employee: { '@type': 'Person', name: c.phones.school.name }, makesOffer: [offer(p.crumb, c.prices.lessonHour, 'HOUR')] };
+}
+
 // ---------- fragmente comune ----------
 function head(c, lang, { title, description, path, jsonld }) {
   const canonical = SITE + path;
@@ -98,12 +124,15 @@ ${alternates}
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="${c.locale}">
+<meta property="og:image" content="${SITE}${OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1E33">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#1D5FD1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Manrope:wght@400;500;600;700${c.dir === 'rtl' ? '&family=Heebo:wght@400;500;700;800' : ''}&display=swap">
@@ -264,15 +293,7 @@ ${inp('notes', f.notes, 'text', `placeholder="${esc(f.notesPlaceholder)}"`)}
 function homePage(c, lang) {
   const h = c.home;
   const path = url(lang);
-  const jsonld = {
-    '@context': 'https://schema.org', '@type': 'SportsActivityLocation', name: c.google.rental.name,
-    description: h.description, url: SITE + path, telephone: c.phones.rental.display,
-    address: { '@type': 'PostalAddress', streetAddress: 'Strada Octavian Goga 1', addressLocality: 'Sinaia', addressRegion: 'Prahova', postalCode: '106100', addressCountry: 'RO' },
-    geo: { '@type': 'GeoCoordinates', latitude: 45.3526297, longitude: 25.5497807 },
-    openingHours: 'Mo-Su 08:00-18:00', priceRange: 'RON 15-60',
-    aggregateRating: { '@type': 'AggregateRating', ratingValue: c.google.rental.rating.replace(',', '.'), reviewCount: c.google.rental.count },
-    sameAs: [c.google.rental.url]
-  };
+  const jsonld = { '@context': 'https://schema.org', '@graph': [website(c, lang), rentalEntity(c, lang), schoolEntity(c, lang)] };
   const steps = h.route.steps;
   const stepCard = (s, dark) => `<article class="card card-top${dark ? ' card-dark' : ''}"><div class="card-head">${icon(s.icon, 32)}<span class="time">${esc(s.time)}</span></div><h3>${esc(s.h3)}</h3><p>${esc(s.text)}</p></article>`;
   return head(c, lang, { title: h.title, description: h.description, path, jsonld }) + header(c, lang, '') + `
@@ -368,7 +389,14 @@ function subPage(c, lang, slug) {
   const p = c.pages[slug];
   const path = url(lang, slug);
   const stars = p.stat.stars ? `<span class="stars" aria-label="5/5">★★★★★</span>` : '';
-  const jsonld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+  const graph = [
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: c.ui.home, item: SITE + url(lang) },
+      { '@type': 'ListItem', position: 2, name: p.crumb, item: SITE + path }] },
+    { '@type': 'FAQPage', '@id': SITE + path + '#faq', inLanguage: lang, mainEntity: p.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+    slug === 'scoala-ski-sinaia' ? schoolEntity(c, lang) : rentalEntity(c, lang)
+  ];
+  const jsonld = { '@context': 'https://schema.org', '@graph': graph };
   const sections = p.sections.map(s => {
     switch (s.type) {
       case 'text': { const links = s.links || (s.link ? [s.link] : []); return `<section class="section"><div class="wrap"><div class="text-block"><h2>${esc(s.h2)}</h2><p>${esc(s.text)}</p>${links.length ? `<div class="btn-row">${links.map(l => `<a class="btn btn-sm btn-line" href="${resolveHref(c, lang, l.href)}"${l.href.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${esc(l.label)}</a>`).join('')}</div>` : ''}</div></div></section>`; }

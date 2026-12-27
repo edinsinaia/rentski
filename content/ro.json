@@ -548,12 +548,12 @@
       }
     },
     "scoala-ski-sinaia": {
-      "title": "Școală de ski și snowboard Sinaia, lecții private, 5 stele pe Google",
-      "description": "Lecții private de ski și snowboard în Sinaia, pentru copii de la 3 ani și adulți, în română sau engleză. 300 lei/oră, lecția recomandată de 2 ore 600 lei. Nota 5 pe Google.",
+      "title": "Instructor ski Sinaia: lecții private ski și snowboard, 300 lei/oră",
+      "description": "Instructor de ski și snowboard în Sinaia pentru copii de la 3 ani și adulți, în română sau engleză. 300 lei/oră, 600 lei lecția de 2 ore. Nota 5 pe Google.",
       "crumb": "Școală de ski",
       "icon": "school",
       "eyebrow": "Monitor Ski & Snowboard Sinaia",
-      "h1": "Lecții private de ski și snowboard, de la centrul de lângă gară",
+      "h1": "Instructor de ski și snowboard în Sinaia, lecții private de la centrul de lângă gară",
       "lead": "Pentru copii de la 3 ani și adulți, de la prima zi pe zăpadă până la corectarea tehnicii. În română sau engleză. Ne întâlnim la centrul de închirieri, te echipezi și urcăm împreună: nu cauți instructorul la baza pârtiei și nu pierzi prima oră.",
       "stat": {
         "big": "5,0",
@@ -622,8 +622,8 @@
       }
     },
     "sanii-sinaia": {
-      "title": "Sănii de închiriat Sinaia, 40 lei/zi, lângă gară",
-      "description": "Sanie de închiriat la 3 minute de Gara Sinaia, 40 lei pe zi, pentru copii mici. Te dai prin oraș și în Parcul Dimitrie Ghica, chiar în fața centrului. Scaun cu centură disponibil.",
+      "title": "Cu sania în Sinaia: unde te dai și sănii de închiriat, 40 lei/zi",
+      "description": "În Sinaia nu există pârtie amenajată de sănii la gondolă. Te dai în Parcul Dimitrie Ghica, la 3 minute de gară. Închiriezi sania chiar în fața parcului, 40 lei/zi.",
       "crumb": "Sănii",
       "icon": "sled",
       "eyebrow": "Sănii de închiriat",
@@ -681,12 +681,12 @@
       }
     },
     "cartela-ski-sinaia": {
-      "title": "Cartela de ski Sinaia: cum o cumperi online și ce să iei pentru o zi",
-      "description": "Cartela de ski pentru Sinaia se cumpără online din shop-ul oficial al gondolei: cont în 2 minute, intri direct fără coadă. Îți spunem ce cartelă ți se potrivește.",
+      "title": "Ski pass Sinaia: cum cumperi cartela online, fără coadă",
+      "description": "Ski pass-ul pentru Sinaia se cumpără online, din shop-ul oficial al gondolei: cont în 2 minute, cod QR pe email, intri fără coadă. Ce cartelă iei pentru o zi.",
       "crumb": "Cartela de ski",
       "icon": "card",
       "eyebrow": "Cartela de ski",
-      "h1": "Cartela de ski Sinaia, cumpărată din tren",
+      "h1": "Ski pass Sinaia: cartela de ski, cumpărată din tren",
       "lead": "Coada de la casele de bilete de la baza gondolei e primul loc unde se pierde o dimineață de ski. Cartela se cumpără online, din shop-ul oficial al gondolei. Îți faci cont (2 minute), alegi cartela, plătești cu cardul și la gondolă intri direct. Dacă nu știi ce cartelă ți se potrivește, scrie-ne pe WhatsApp cu o zi înainte.",
       "stat": {
         "big": "2 min",
@@ -823,12 +823,12 @@
       }
     },
     "vremea-partii-sinaia": {
-      "title": "Vremea pe pârtiile din Sinaia azi: webcam, zăpadă, ce pârtii sunt deschise",
+      "title": "Este zăpadă la Sinaia azi? Webcam, vreme și pârtii deschise",
       "description": "Cum e vremea pe pârtiile din Sinaia înainte să pleci de acasă: webcam în direct și un mesaj pe WhatsApp la centrul de închirieri de lângă gară, deschis de la 08:00.",
       "crumb": "Vremea",
       "icon": "weather",
       "eyebrow": "Vremea și pârtiile",
-      "h1": "Cum e sus, înainte să pleci de acasă",
+      "h1": "Este zăpadă la Sinaia? Cum afli înainte să pleci de acasă",
       "lead": "Sinaia are două etaje de vreme: în oraș poate ploua, la Cota 2000 poate ninge. Înainte să te urci în tren, uită-te pe webcam și scrie-ne pe WhatsApp: suntem la 3 minute de gară de la 08:00 și îți spunem cum e pe pârtie, ce e deschis și dacă merită ziua.",
       "stat": {
         "big": "08:00",

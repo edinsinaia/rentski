@@ -2,7 +2,8 @@
 // Publică rentski.ro din GitHub: descarcă folderul dist/ din branch-ul main și îl pune în public_html.
 // Apel: https://rentski.ro/_deploy/deploy.php?key=<cheia din _deploy/.key>
 // Fără cheie corectă nu face nimic. Nu atinge cgi-bin, inchirieriski, .well-known, _deploy.
-// Versiunea 2 (nov 2026): doar funcții PHP, fără comenzi shell.
+// Versiunea 3 (dec 2026): doar funcții PHP. Copiază întâi peste site-ul vechi și șterge abia la final ce nu mai există,
+// deci site-ul nu rămâne niciodată gol. Un fișier blocat de server e sărit și raportat, nu oprește publicarea.
 declare(strict_types=1);
 
 $keyFile = __DIR__ . '/.key';
@@ -30,16 +31,26 @@ function rrmdir(string $dir): void {
     rmdir($dir);
 }
 
-function rcopy(string $src, string $dst): int {
+function rcopy(string $src, string $dst, array &$failed): int {
     $n = 0;
-    if (!is_dir($dst)) mkdir($dst, 0755, true);
+    if (!is_dir($dst) && !@mkdir($dst, 0755, true)) { $failed[] = $dst; return 0; }
     foreach (scandir($src) as $f) {
         if ($f === '.' || $f === '..') continue;
         $s = "$src/$f"; $d = "$dst/$f";
-        if (is_dir($s)) { $n += rcopy($s, $d); }
-        else { if (!copy($s, $d)) fail("nu pot copia $f"); $n++; }
+        if (is_dir($s)) { $n += rcopy($s, $d, $failed); continue; }
+        if (is_file($d) && md5_file($d) === md5_file($s)) { $n++; continue; } // neschimbat
+        if (@copy($s, $d)) $n++; else $failed[] = $d;
     }
     return $n;
+}
+
+// șterge din $dst ce nu mai există în $src
+function prune(string $src, string $dst, array $keep): void {
+    foreach (scandir($dst) as $f) {
+        if ($f === '.' || $f === '..' || in_array($f, $keep, true)) continue;
+        if (!file_exists("$src/$f")) { @rrmdir("$dst/$f"); continue; }
+        if (is_dir("$src/$f") && is_dir("$dst/$f")) prune("$src/$f", "$dst/$f", []);
+    }
 }
 
 if (!class_exists('ZipArchive')) fail('extensia zip lipsește din PHP');
@@ -68,12 +79,10 @@ $zip->close();
 $dist = "$work/rentski-main/dist";
 if (!is_dir($dist) || !is_file("$dist/index.html")) fail('dist/ lipsește din repo sau nu are index.html');
 
-// 4. golește public_html (păstrând folderele din $keep) și copiază dist/
-foreach (scandir($pub) as $f) {
-    if ($f === '.' || $f === '..' || in_array($f, $keep, true)) continue;
-    rrmdir("$pub/$f");
-}
-$count = rcopy($dist, $pub);
+// 4. copiază peste site-ul existent; șterge fișierele vechi doar dacă totul s-a copiat
+$failed = [];
+$count = rcopy($dist, $pub, $failed);
+if (!$failed) prune($dist, $pub, $keep);
 
 // 5. curățenie
 rrmdir($work);

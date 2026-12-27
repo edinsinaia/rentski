@@ -285,8 +285,8 @@
       "ctaBand": {"h2": "Book in the evening, it's ready in the morning.", "text": "The form shows your total and sends the request on WhatsApp.", "button": "reserve"}
     },
     "scoala-ski-sinaia": {
-      "title": "Ski and snowboard school in Sinaia, private lessons, 5 stars on Google",
-      "description": "Private ski and snowboard lessons in Sinaia for children from age 3 and adults, in English or Romanian. 300 lei/hour, recommended 2-hour lesson 600 lei. Rated 5 on Google.",
+      "title": "Ski instructor in Sinaia: private ski & snowboard lessons in English",
+      "description": "Private ski and snowboard lessons in Sinaia for children from age 3 and adults, in English or Romanian. 300 lei/hour, 600 lei for 2 hours. Rated 5 on Google.",
       "crumb": "Ski school",
       "icon": "school",
       "eyebrow": "Monitor Ski & Snowboard Sinaia",
@@ -336,7 +336,7 @@
       "ctaBand": {"h2": "Book a sled the evening before.", "text": "Enter the number of sleds in the form; everything goes out on WhatsApp.", "button": "reserve"}
     },
     "cartela-ski-sinaia": {
-      "title": "Sinaia ski pass: how to buy it online and which one to get for a day",
+      "title": "Sinaia ski pass: how to buy it online and skip the queue",
       "description": "The Sinaia ski pass is bought online from the gondola's official shop: account in 2 minutes, walk straight in without queuing. We tell you which pass suits you.",
       "crumb": "Ski pass",
       "icon": "card",
@@ -359,8 +359,8 @@
       "ctaBand": {"h2": "Not sure which pass to get?", "text": "Message us on WhatsApp the day before: we tell you what to get for your level and the time you have.", "button": "whatsapp"}
     },
     "gara-sinaia-gondola": {
-      "title": "How to get from Sinaia train station to the gondola: taxi, on foot or the old cable car",
-      "description": "From Sinaia train station to the gondola it's 4 km uphill. With equipment, the shortest route: 3 minutes' walk to the rental centre, then a taxi for about 30 lei, up to 3 people. What we don't recommend and why.",
+      "title": "Sinaia train station to the gondola: taxi, on foot or cable car",
+      "description": "From Sinaia train station to the gondola it's 4 km uphill. With equipment: 3 minutes' walk to the rental centre, then a taxi for about 30 lei, up to 3 people.",
       "crumb": "Station to gondola",
       "icon": "train",
       "eyebrow": "From the station to the gondola",
@@ -386,12 +386,12 @@
       "ctaBand": {"h2": "Stop at our centre, 3 minutes from the station.", "text": "We gear you up and call your taxi. Book the evening before so there's no wait at all.", "button": "reserve"}
     },
     "vremea-partii-sinaia": {
-      "title": "Weather on the Sinaia slopes today: webcam, snow, which runs are open",
+      "title": "Is there snow in Sinaia today? Webcam, weather and open slopes",
       "description": "Check the weather on the Sinaia slopes before leaving home: live webcam and a WhatsApp message to the rental centre by the train station, open from 08:00.",
       "crumb": "Weather",
       "icon": "weather",
       "eyebrow": "Weather and slopes",
-      "h1": "What it's like up there, before you leave home",
+      "h1": "Is there snow in Sinaia? Check before you leave home",
       "lead": "Sinaia has two floors of weather: it can rain in town while it snows at Cota 2000. Before you board the train, check the webcam and message us on WhatsApp: we're 3 minutes from the station from 08:00 and we'll tell you how the slopes are, what's open and whether the day is worth it.",
       "stat": {"big": "08:00", "small": "from this time we reply on WhatsApp with the weather on the slopes", "link": "Slope webcams", "href": "link:webcam"},
       "cta": {"primary": "whatsappWeather", "secondary": "reserve"},
