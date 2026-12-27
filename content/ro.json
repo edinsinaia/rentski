@@ -111,7 +111,11 @@
     }
   ],
   "home": {
-    "news": {"tag": "Nou", "text": "S-a deschis sezonul de schi la Sinaia", "href": "/deschidere-sezon-ski-sinaia-2026/"},
+    "news": {
+      "tag": "Nou",
+      "text": "S-a deschis sezonul de schi la Sinaia",
+      "href": "/deschidere-sezon-ski-sinaia-2026/"
+    },
     "title": "Închirieri Ski & Snowboard Sinaia, lângă gară, 60 lei/zi",
     "description": "Închirieri ski, snowboard și sănii la 3 minute de Gara Sinaia. Depozit de bagaje, taxi la gondolă. Școală de ski. Rezervă online.",
     "eyebrow": "La doar 3 minute de Gara Sinaia",
@@ -290,7 +294,7 @@
       "text": "Primele coborâri sunt mai plăcute atunci când ai pe cineva lângă tine care îți explică fiecare mișcare și te ajută să capeți încredere. Organizăm lecții private de schi și snowboard pentru copii începând de la 3 ani și pentru adulți, indiferent de nivel. Ne întâlnim la centrul de închirieri, pregătim echipamentul și pornim împreună către pârtie. Lecțiile se desfășoară în română sau engleză, iar școala noastră are o evaluare de 5 din 5 pe Google, din 36 de recenzii.",
       "whyH3": "De ce recomandăm lecțiile de două ore?",
       "why": "În primele minute pe schiuri înveți să îți găsești echilibrul, să controlezi viteza și să te oprești. Pentru a exersa toate acestea în liniște, este nevoie de ceva mai mult decât o oră. Din experiența noastră, două ore reprezintă un interval potrivit pentru o primă lecție: suficient pentru a înțelege și repeta exercițiile de bază, fără să ajungi la un nivel prea mare de oboseală.",
-      "more": "Detalii despre lecții și prețuri",
+      "more": "Instructor ski Sinaia: detalii și prețuri",
       "colLesson": "Tipul lecției",
       "colPrice": "Tarif",
       "rows": [
@@ -444,7 +448,7 @@
         {
           "type": "text",
           "h2": "Înainte să pleci de acasă",
-          "text": "Deocamdată e deschisă o singură pârtie, iar pentru vineri se anunță vânt, deci programul se poate schimba. Verifică dimineața pagina Gondola Sinaia sau scrie-ne pe WhatsApp de la 08:00. Dacă gondola nu funcționează în ziua ta, îți mutăm rezervarea fără costuri.",
+          "text": "La deschidere s-a schiat doar pe Lăptici 1. Între timp s-au deschis și alte pârtii: vezi ultima actualizare pe pagina de vreme. Verifică dimineața pagina Gondola Sinaia sau scrie-ne pe WhatsApp de la 08:00. Dacă gondola nu funcționează în ziua ta, îți mutăm rezervarea fără costuri.",
           "links": [
             {
               "label": "Gondola Sinaia pe Facebook",
@@ -465,7 +469,7 @@
       "faq": [
         {
           "q": "Ce pârtii sunt deschise la Sinaia?",
-          "a": "La deschiderea sezonului, pe 10 decembrie 2026, e deschisă pârtia Lăptici 1. Pentru situația la zi, verifică pagina Gondola Sinaia sau scrie-ne pe WhatsApp."
+          "a": "Pe 27 decembrie 2026 sunt deschise Lăptici 1, Lăptici 2 și pârtia de începători de la Cota 1400. Pentru situația la zi, verifică pagina Gondola Sinaia sau scrie-ne pe WhatsApp."
         },
         {
           "q": "Ce se întâmplă dacă gondola nu funcționează în ziua mea?",
@@ -500,7 +504,13 @@
         {
           "type": "text",
           "h2": "Ce mai găsești aici",
-          "text": "Depozit pentru bagaje pe toată ziua, cască și ochelari cu 15 lei pe zi fiecare, taxi chemat de noi până la gondolă (aproximativ 30 lei pe cursă, până la 3 persoane cu echipament). După închiriere primești și voucherul de 10% reducere la restaurantul Ramayana, la 50 de metri de noi."
+          "text": "Depozit pentru bagaje pe toată ziua, cască și ochelari cu 15 lei pe zi fiecare, taxi chemat de noi până la gondolă (aproximativ 30 lei pe cursă, până la 3 persoane cu echipament). După închiriere primești și voucherul de 10% reducere la restaurantul Ramayana, la 50 de metri de noi.",
+          "links": [
+            {
+              "label": "Instructor ski Sinaia",
+              "href": "/scoala-ski-sinaia/"
+            }
+          ]
         },
         {
           "type": "steps",
@@ -592,12 +602,34 @@
           "intro": "Echipamentul nu e inclus; îl închiriezi tot de la noi, 60 lei pe zi. Pentru grupuri mai mari sau lecții organizate pe parcursul mai multor zile, putem stabili o ofertă personalizată."
         },
         {
+          "type": "steps",
+          "h2": "Cum decurge o lecție de ski la Sinaia",
+          "items": [
+            "Ne scrii pe WhatsApp cu o zi înainte: câte persoane, vârsta, nivelul și ora la care ajungi.",
+            "Ne întâlnim la centrul de închirieri, la 3 minute de gară, și te echipezi.",
+            "Urcăm împreună. Începătorii pornesc de pe pârtia de începători de la Cota 1400, când este deschisă.",
+            "După două ore știi ce ai de exersat și poți rămâne pe pârtie cât îți permite cartela."
+          ]
+        },
+        {
           "type": "reviews",
           "h2": "Ce spun părinții și elevii",
           "who": "school"
         }
       ],
       "faq": [
+        {
+          "q": "Cât costă un instructor de ski la Sinaia?",
+          "a": "La noi, lecția privată costă 300 lei pe oră, adică 600 lei pentru lecția recomandată de 2 ore. În grup de minimum două persoane, 500 lei de persoană pentru 2 ore. Echipamentul se închiriază separat, 60 lei pe zi, iar cartela de ski se cumpără separat."
+        },
+        {
+          "q": "De la ce vârstă pot copiii să ia lecții de ski?",
+          "a": "De la 3 ani. Sub 3 ani nu recomandăm lecții."
+        },
+        {
+          "q": "Pe ce pârtie învață începătorii la Sinaia?",
+          "a": "Pe pârtia de începători de la Cota 1400, când este deschisă. Ce e deschis în ziua ta îți spunem pe WhatsApp, de la 08:00."
+        },
         {
           "q": "Cât timp îi ia unui începător să coboare singur o pârtie?",
           "a": "La finalul primei lecții de 2 ore, în medie, aluneci, te oprești și faci primele viraje pe pârtia de începători. O pârtie întreagă, singur și controlat, vine de obicei după a doua lecție."
@@ -707,7 +739,13 @@
         {
           "type": "text",
           "h2": "Ce cartelă pentru ce zi",
-          "text": "Unui începător la prima lecție îi recomandăm cartela de jumătate de zi: două ore de lecție și încă puțin pe pârtia de începători sunt suficiente pentru prima zi. Pentru o zi întreagă de ski, tipurile de cartelă și prețurile sezonului sunt pe shop-ul gondolei. Dacă nu te lămurești, scrie-ne pe WhatsApp cu o zi înainte."
+          "text": "Unui începător la prima lecție îi recomandăm cartela de jumătate de zi: două ore de lecție și încă puțin pe pârtia de începători sunt suficiente pentru prima zi. Pentru o zi întreagă de ski, tipurile de cartelă și prețurile sezonului sunt pe shop-ul gondolei. Dacă nu te lămurești, scrie-ne pe WhatsApp cu o zi înainte.",
+          "links": [
+            {
+              "label": "Instructor ski Sinaia",
+              "href": "/scoala-ski-sinaia/"
+            }
+          ]
         },
         {
           "type": "text",
@@ -890,11 +928,17 @@
       }
     }
   },
-  "notice": {"text": "Vineri, 25 decembrie, centrul de închirieri este închis. Ne revedem sâmbătă, 26 decembrie, de la 08:00. Crăciun fericit!", "until": "2026-12-26"},
+  "notice": {
+    "text": "Vineri, 25 decembrie, centrul de închirieri este închis. Ne revedem sâmbătă, 26 decembrie, de la 08:00. Crăciun fericit!",
+    "until": "2026-12-26"
+  },
   "weatherMessage": "Bună! Cum e vremea pe pârtie azi și ce e deschis?",
   "today": {
     "h2": "Azi pe pârtie",
-    "text": "Sezonul 2026 - 2027 s-a deschis joi, 10 decembrie: se schiază pe pârtia Lăptici 1, iar gondola din oraș funcționează. Pentru situația de azi, scrie-ne pe WhatsApp de la 08:00.", "date": "9 decembrie 2026", "more": "Citește detaliile deschiderii", "moreHref": "/deschidere-sezon-ski-sinaia-2026/",
+    "text": "Pe 27 decembrie sunt deschise pârtiile Lăptici 1 și Lăptici 2 și pârtia de începători de la Cota 1400. Situația se poate schimba de la o zi la alta: pentru azi, scrie-ne pe WhatsApp de la 08:00.",
+    "date": "27 decembrie 2026",
+    "more": "Lecții pentru începători",
+    "moreHref": "/scoala-ski-sinaia/",
     "updated": "Actualizat"
   }
 }
