@@ -562,7 +562,7 @@
     },
     "scoala-ski-sinaia": {
       "title": "Ski instructor in Sinaia: private ski & snowboard lessons in English",
-      "description": "Private ski and snowboard lessons in Sinaia for children from age 3 and adults, in English or Romanian. 300 lei/hour, 600 lei for 2 hours. Rated 5 on Google.",
+      "description": "Certified instructor, former national alpine champion, 15 years of teaching. Private ski and snowboard lessons in Sinaia from age 3, 300 lei/hour. Rated 5 on Google.",
       "crumb": "Ski school",
       "icon": "school",
       "eyebrow": "Monitor Ski & Snowboard Sinaia",
@@ -580,6 +580,16 @@
         "secondary": "reserve"
       },
       "sections": [
+        {
+          "type": "instructor",
+          "h2": "Your instructor: Edi Frățilă",
+          "paras": [
+            "I am a certified instructor and a former national alpine skiing champion. I have been teaching for 15 years, children from age 3 and adults.",
+            "I work at your pace, in English or Romanian. The school is rated 5.0 out of 5 on Google, from 36 reviews."
+          ],
+          "alt": "Edi Frățilă, ski and snowboard instructor, on the slope",
+          "cta": "whatsappSchool"
+        },
         {
           "type": "twoCol",
           "left": {
@@ -610,7 +620,7 @@
           "items": [
             "Message us on WhatsApp the day before: how many people, ages, level and your arrival time.",
             "We meet at the rental centre, 3 minutes from the train station, and you gear up.",
-            "We go up together. Beginners start on the beginner slope at Cota 1400, when it is open.",
+            "We go up together. Beginners take their first lesson on the beginner slope at Cota 1400.",
             "After two hours you know what to practise and can stay on the slope for as long as your pass allows."
           ]
         },
@@ -631,7 +641,7 @@
         },
         {
           "q": "Which slope do beginners learn on in Sinaia?",
-          "a": "The beginner slope at Cota 1400, when it is open. We tell you on WhatsApp, from 08:00, what is open on your day."
+          "a": "On the beginner slope at Cota 1400, where we hold the first lesson. We tell you on WhatsApp, from 08:00, what else is open on your day."
         },
         {
           "q": "How long until a beginner can ski down a slope alone?",

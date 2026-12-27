@@ -345,3 +345,9 @@ td.soft { font-family: var(--font-body); font-weight: 700; font-size: 15px; colo
 
 /* Anunț temporar (ex. închis de sărbători) */
 .site-notice { background: #B42318; color: #FFF; text-align: center; font-weight: 600; font-size: 15px; line-height: 1.4; padding: 10px 16px; }
+
+/* prezentarea instructorului */
+.instructor { display:grid; gap:24px; align-items:center; }
+.instructor img { width:100%; height:auto; max-height:520px; object-fit:cover; object-position:50% 20%; border-radius:24px; display:block; }
+.instructor .text-block p + p { margin-top:12px; }
+@media (min-width:760px) { .instructor { grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:48px; } .instructor img { max-height:600px; } }

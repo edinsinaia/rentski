@@ -559,7 +559,7 @@
     },
     "scoala-ski-sinaia": {
       "title": "Instructor ski Sinaia: lecții private ski și snowboard, 300 lei/oră",
-      "description": "Instructor de ski și snowboard în Sinaia pentru copii de la 3 ani și adulți, în română sau engleză. 300 lei/oră, 600 lei lecția de 2 ore. Nota 5 pe Google.",
+      "description": "Instructor atestat, fost campion național la schi alpin, 15 ani de predare. Lecții de ski și snowboard în Sinaia, de la 3 ani, 300 lei/oră. Nota 5 pe Google.",
       "crumb": "Școală de ski",
       "icon": "school",
       "eyebrow": "Monitor Ski & Snowboard Sinaia",
@@ -577,6 +577,16 @@
         "secondary": "reserve"
       },
       "sections": [
+        {
+          "type": "instructor",
+          "h2": "Instructorul tău: Edi Frățilă",
+          "paras": [
+            "Sunt instructor atestat și fost campion național la schi alpin. Predau de 15 ani, copiilor de la 3 ani și adulților.",
+            "Lucrez în ritmul tău, în română sau engleză. Nota școlii pe Google este 5,0 din 5, din 36 de recenzii."
+          ],
+          "alt": "Edi Frățilă, instructor de ski și snowboard, pe pârtie",
+          "cta": "whatsappSchool"
+        },
         {
           "type": "twoCol",
           "left": {
@@ -607,7 +617,7 @@
           "items": [
             "Ne scrii pe WhatsApp cu o zi înainte: câte persoane, vârsta, nivelul și ora la care ajungi.",
             "Ne întâlnim la centrul de închirieri, la 3 minute de gară, și te echipezi.",
-            "Urcăm împreună. Începătorii pornesc de pe pârtia de începători de la Cota 1400, când este deschisă.",
+            "Urcăm împreună. Începătorii fac prima lecție pe pârtia de începători de la Cota 1400.",
             "După două ore știi ce ai de exersat și poți rămâne pe pârtie cât îți permite cartela."
           ]
         },
@@ -628,7 +638,7 @@
         },
         {
           "q": "Pe ce pârtie învață începătorii la Sinaia?",
-          "a": "Pe pârtia de începători de la Cota 1400, când este deschisă. Ce e deschis în ziua ta îți spunem pe WhatsApp, de la 08:00."
+          "a": "Pe pârtia de începători de la Cota 1400, acolo facem prima lecție. Ce mai e deschis în ziua ta îți spunem pe WhatsApp, de la 08:00."
         },
         {
           "q": "Cât timp îi ia unui începător să coboare singur o pârtie?",

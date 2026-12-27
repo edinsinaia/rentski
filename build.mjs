@@ -99,7 +99,7 @@ function schoolEntity(c, lang) {
   const p = c.pages['scoala-ski-sinaia'];
   return { '@type': 'SportsActivityLocation', '@id': SCHOOL_ID, name: c.google.school.name, description: p.description, url: SITE + url(lang, 'scoala-ski-sinaia'), image: SITE + OG_IMAGE,
     telephone: c.phones.school.display, address: ADDRESS, geo: GEO, priceRange: `${c.prices.lessonHour} RON`, sameAs: [c.google.school.url],
-    employee: { '@type': 'Person', name: c.phones.school.name }, makesOffer: [offer(p.crumb, c.prices.lessonHour, 'HOUR')] };
+    employee: { '@type': 'Person', name: c.phones.school.name, jobTitle: 'Instructor de ski și snowboard', image: SITE + '/img/edi-fratila-instructor-ski-sinaia.jpg' }, makesOffer: [offer(p.crumb, c.prices.lessonHour, 'HOUR')] };
 }
 
 // ---------- fragmente comune ----------
@@ -400,6 +400,7 @@ function subPage(c, lang, slug) {
   const sections = p.sections.map(s => {
     switch (s.type) {
       case 'text': { const links = s.links || (s.link ? [s.link] : []); return `<section class="section"><div class="wrap"><div class="text-block"><h2>${esc(s.h2)}</h2><p>${esc(s.text)}</p>${links.length ? `<div class="btn-row">${links.map(l => `<a class="btn btn-sm btn-line" href="${resolveHref(c, lang, l.href)}"${l.href.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${esc(l.label)}</a>`).join('')}</div>` : ''}</div></div></section>`; }
+      case 'instructor': return `<section class="section"><div class="wrap instructor"><img src="/img/edi-fratila-instructor-ski-sinaia.jpg" width="840" height="1120" alt="${esc(s.alt)}"><div class="text-block"><h2>${esc(s.h2)}</h2>${s.paras.map(t => `<p>${esc(t)}</p>`).join('')}<div class="btn-row">${button(c, lang, s.cta, 'btn-primary')}</div></div></div></section>`;
       case 'steps': return `<section class="section bg-surface"><div class="wrap"><div class="section-head"><h2>${esc(s.h2)}</h2></div><ol class="steps">${s.items.map(i => `<li>${esc(i)}</li>`).join('')}</ol></div></section>`;
       case 'pricing': return `<section class="section" id="preturi"><div class="wrap split"><div class="section-head" style="margin:0"><h2>${esc(c.home.pricing.h2)}</h2><p class="lead">${esc(c.home.pricing.intro)}</p></div>${pricingTable(c, c.home.pricing)}</div></section>`;
       case 'twoCol': return `<section class="section"><div class="wrap two-col"><div class="box"><h2>${esc(s.left.h2)}</h2>${s.left.paras.map((t, i) => `<p${i === s.left.paras.length - 1 ? ' class="strong"' : ''}>${esc(t)}</p>`).join('')}</div><div class="list"><h2>${esc(s.right.h2)}</h2><ul class="checklist">${s.right.items.map(i => `<li>${icon('check', 22, 2.5)}<span>${esc(i)}</span></li>`).join('')}</ul></div></div></section>`;
