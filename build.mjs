@@ -2,10 +2,15 @@
 // Citește content/<lang>.json și scrie site-ul în dist/.
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const SITE = 'https://rentski.ro';
 const OG_IMAGE = '/img/og-rentski.png';
 const ROOT = new URL('.', import.meta.url).pathname;
+// versiune în adresa CSS/JS, ca vizitatorii care revin să nu rămână cu stilul vechi din cache
+const ver = (f) => createHash('md5').update(readFileSync(join(ROOT, f))).digest('hex').slice(0, 8);
+const CSS_V = ver('src/css/site.css');
+const JS_V = ver('src/js/site.js');
 const DIST = join(ROOT, 'dist');
 const LANG_ORDER = ['ro', 'en', 'he'];
 const LANGS = readdirSync(join(ROOT, 'content')).filter(f => f.endsWith('.json')).map(f => f.replace('.json', '')).sort((a, b) => (LANG_ORDER.indexOf(a) + 1 || 99) - (LANG_ORDER.indexOf(b) + 1 || 99));
@@ -136,7 +141,7 @@ ${alternates}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Manrope:wght@400;500;600;700${c.dir === 'rtl' ? '&family=Heebo:wght@400;500;700;800' : ''}&display=swap">
-<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/site.css?v=${CSS_V}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
 </head>
 <body>
@@ -177,7 +182,7 @@ function footer(c, lang) {
 <span class="note">${esc(c.ui.footerNote)}</span>
 </div>
 </footer>
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v=${JS_V}" defer></script>
 </body>
 </html>`;
 }
