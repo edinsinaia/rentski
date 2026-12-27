@@ -88,3 +88,4 @@ if (!$failed) prune($dist, $pub, $keep);
 rrmdir($work);
 
 echo "OK: rentski.ro publicat din GitHub (main) la " . date('Y-m-d H:i:s') . " ($count fișiere)\n";
+if ($failed) echo 'ATENȚIE, sărite (blocate de server): ' . implode(', ', array_map(fn($p) => substr($p, strlen($pub) + 1), $failed)) . "\n";
